@@ -1,0 +1,1 @@
+# The documentation is located in the Documentation folder
